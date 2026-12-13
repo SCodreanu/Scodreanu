@@ -80,6 +80,35 @@
 
 ### Featured Projects
 
+
+<details>
+  <summary><strong>🎮 Reversky - Digital TCG</strong></summary>
+  <br/>
+
+  <p><strong>Integrated Laboratory Project – 2026</strong></p>
+
+  <p>A horror-themed digital Trading Card Game (TCG) developed by a 
+    multidisciplinary team of nine members across Web Development, 
+    Software Development and Digital Strategy.</p>
+
+  <p><strong>Role:</strong> Team Leader & Frontend Developer</p>
+
+  <ul>
+    <li>Led a multidisciplinary team, managing project planning, tasks and deadlines.</li>
+    <li>Designed and developed the entire web platform's user interface.</li>
+    <li>Implemented responsive layouts and reusable components.</li>
+    <li>Developed interactive features for the card catalog, shop, pack opening, collection and deck building.</li>
+    <li>Managed the development workflow using Git and GitHub Projects.</li>
+    <li>Delivered the final project presentation and live platform demonstration.</li>
+  </ul>
+
+  <p>
+    <a href="https://github.com/SCodreanu/gruppo-07-reversky">
+      <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository">
+    </a>
+  </p>
+</details>
+
 <details>
   <summary><strong>🚲 OpenAVO — Monitoring Turin's Biciplan</strong></summary>
   <br/>
@@ -93,7 +122,6 @@
 <strong><a href="https://ftp.openavo4ci.altervista.org/php/homepage.php">Explore OpenAVO Project →</a></strong>
 </details>
 
-<br/>
 
 <details>
   <summary><strong>📝 Guinea-Bissau API RESTful integration</strong></summary>
