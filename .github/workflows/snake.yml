@@ -19,13 +19,13 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # cyan/light-blue snake, blue/cyan contribution levels
-          # color_dots = empty cell, then low -> high contributions (exactly 5)
+          # Blue contribution palette with progressive intensity
+          # color_dots = empty cell, then low -> high contributions
           outputs: |
-            dist/snake-light.svg?color_snake=#00b4d8&color_dots=#ebedf0,#caf0f8,#90e0ef,#0077b6,#03045e
-            dist/snake-dark.svg?color_snake=#48cae4&color_dots=#161b22,#03045e,#0077b6,#00b4d8,#90e0ef
+            dist/snake-light.svg?color_snake=#0891b2&color_dots=#ebedf0,#b6e0fe,#66b8f5,#2385d1,#07539b
+            dist/snake-dark.svg?color_snake=#22d3ee&color_dots=#161b22,#12365e,#175a9c,#2589d8,#67c8ff
 
-      - name: Push SVGs to the output branch
+      - name: Push SVGs to the snake branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: snake
