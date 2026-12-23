@@ -161,11 +161,12 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/SCodreanu/SCodreanu/snake/github-snake-dark.svg">
+      srcset="https://githubusercontent.com">
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/SCodreanu/SCodreanu/snake/github-snake.svg">
+      srcset="https://githubusercontent.com">
     <img alt="GitHub contribution snake"
-      src="https://raw.githubusercontent.com/SCodreanu/SCodreanu/snake/github-snake.svg"
+      src="https://githubusercontent.com"
       width="100%">
   </picture>
 </div>
+
